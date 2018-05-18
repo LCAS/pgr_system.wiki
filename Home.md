@@ -9,7 +9,7 @@ The system is a self-hosted solution providing an easy to use online browser-bas
 * Saml2 login via an institutions single-signon page (e.g. at the University of Lincoln). Any student or member of staff can authenticate and gain access to the data base in principle, however, different [[user roles]] restrict access as appropriate
 * management of student records (including interruptions, programmes enrolled on, status, etc), supervisors, and management of compulsary and optional milestones forming part of a PGR journey
 * support for a simple [[workflow]] of submitting and approving documentation required for [[PGR milestones]], as detailed in [PGR regulations](http://secretariat.blogs.lincoln.ac.uk/university-regulations/)
-* Email [[notification system]] informing about workflow events (submission and approvals of documentation), and reminding of upcoming milestones
-* [[Flexible reporting]] (versatile filtering and querying) and export to Excel, PDF, as well as direct printing.
+* Email [[notifications]] system informing about workflow events (submission and approvals of documentation), and reminding of upcoming milestones
+* Flexible [[reporting]] (versatile filtering and querying) and export to Excel, PDF, as well as direct printing.
 
 __Issues can be viewed and reported either directly in [GitHub](https://github.com/lcas/pgr_system/issues) or reported without a GitHub account [here](https://gitreports.com/issue/LCAS/pgr_system/).__
