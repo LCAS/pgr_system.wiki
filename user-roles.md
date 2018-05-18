@@ -83,4 +83,4 @@ Admins themselves are not notified on an individual basis, however, one email ad
 
 ## Super-Admin
 
-This is a special role for the college PGR manager, it allows new [[Timeline Template]], types of [[Milestones]], and other statuses to be added to the system. 
+This is a special role for the college PGR manager, it allows new [[Timeline Template]], types of [[PGR Milestones]], and other statuses to be added to the system. 
